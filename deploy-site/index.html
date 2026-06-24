@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gửi Phương Vy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Great+Vibes&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="skyCanvas" aria-hidden="true"></canvas>
+    <main class="experience">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title"><span data-girl-name>Phương Vy</span></h1>
+          <p class="hero-subtitle" id="introText">
+            Có những ngày bình thường trở nên đáng nhớ chỉ vì có em xuất hiện.
+          </p>
+          <div class="hero-actions" aria-label="Điều khiển">
+            <button class="btn btn-primary" id="startBtn" type="button">
+              <span>Mở phong thư</span>
+            </button>
+            <button class="icon-btn" id="musicBtn" type="button" aria-label="Bật nhạc nền">
+              ♪
+            </button>
+          </div>
+          <div class="mini-notes" aria-label="Những điều anh thích">
+            <span>nụ cười</span>
+            <span>tin nhắn</span>
+            <span>những ngày có em</span>
+          </div>
+        </div>
+
+        <div class="dream-stage" aria-label="Khung cảnh đêm tỏ tình">
+          <div class="moon" aria-hidden="true"></div>
+          <div class="constellation constellation-one" aria-hidden="true">
+            <i></i><i></i><i></i><i></i>
+          </div>
+          <div class="constellation constellation-two" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </div>
+          <div class="scene-card">
+            <div class="scene-sky"></div>
+            <div class="mountain mountain-back"></div>
+            <div class="mountain mountain-front"></div>
+            <div class="lake"></div>
+            <div class="couple" aria-hidden="true">
+              <span class="person person-left"></span>
+              <span class="person person-right"></span>
+            </div>
+            <button class="envelope" id="envelopeBtn" type="button" aria-label="Mở phong thư">
+              <span class="envelope-back"></span>
+              <span class="letter-preview">
+                <strong>For you</strong>
+                <small>một lời thật lòng</small>
+              </span>
+              <span class="envelope-flap"></span>
+              <span class="envelope-front"></span>
+              <span class="seal">♥</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="memory-strip" aria-label="Kỷ niệm nhỏ">
+        <article class="memory-card">
+          <span class="memory-number">01</span>
+          <h2>Từ một lần gặp</h2>
+          <p>Có những khoảnh khắc không ồn ào, nhưng cứ ở lại trong đầu anh rất lâu.</p>
+        </article>
+        <article class="memory-card">
+          <span class="memory-number">02</span>
+          <h2>Đến một nỗi nhớ</h2>
+          <p>Anh nhận ra mình hay mong điện thoại sáng lên chỉ để thấy tên em.</p>
+        </article>
+        <article class="memory-card">
+          <span class="memory-number">03</span>
+          <h2>Rồi thành lời muốn nói</h2>
+          <p>Không phải cảm xúc thoáng qua, mà là điều anh muốn nghiêm túc giữ gìn.</p>
+        </article>
+      </section>
+      <section class="video-moments" aria-labelledby="video-title">
+        <div class="section-heading">
+          <p class="eyebrow">Những khoảnh khắc của mình</p>
+          <h2 id="video-title">Một chút ký ức bằng video</h2>
+        </div>
+        <div class="video-grid">
+          <article class="video-card" data-video-card>
+            <div class="video-frame">
+              <video controls preload="metadata" playsinline>
+                <source src="videos/07be53028c1543cbaf41a8d3ed92f9d5.MOV" />
+              </video>
+              <div class="video-placeholder">
+                <span>01</span>
+                <strong>Video đầu tiên</strong>
+              </div>
+            </div>
+            <h3>Lần anh muốn lưu lại</h3>
+            <p>Một đoạn nhỏ thôi, nhưng đủ để làm anh mỉm cười rất lâu.</p>
+          </article>
+          <article class="video-card" data-video-card>
+            <div class="video-frame">
+              <video controls preload="metadata" playsinline>
+                <source src="videos/e552dbc100754d2b96649472a3cd1501.MOV" />
+              </video>
+              <div class="video-placeholder">
+                <span>02</span>
+                <strong>Video thứ hai</strong>
+              </div>
+            </div>
+            <h3>Ngày có em trong khung hình</h3>
+            <p>Có em ở đó, mọi thứ bình thường cũng tự nhiên đáng nhớ hơn.</p>
+          </article>
+
+          <article class="video-card" data-video-card>
+            <div class="video-frame">
+              <video controls preload="metadata" playsinline>
+                <source src="videos/video-3.mp4" type="video/mp4" />
+              </video>
+              <div class="video-placeholder">
+                <span>03</span>
+                <strong>Video cuối cùng</strong>
+              </div>
+            </div>
+            <h3>Trước khi anh hỏi điều này</h3>
+            <p>Mọi kỷ niệm nhỏ gom lại thành một câu anh muốn nói thật rõ.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="photo-gallery" aria-labelledby="photo-title">
+        <div class="section-heading">
+          <p class="eyebrow">Album nhỏ của mình</p>
+          <h2 id="photo-title">3 tấm ảnh anh muốn giữ</h2>
+        </div>
+
+        <div class="photo-grid">
+          <figure class="photo-card" data-photo-card>
+            <div class="photo-frame">
+              <img src="images/IMG_4773.jpg" alt="Khoảnh khắc của Phương Vy số 1" />
+              <div class="photo-placeholder">
+                <span>01</span>
+                <strong>Thêm ảnh 1</strong>
+              </div>
+            </div>
+            <figcaption>Một khoảnh khắc rất thương</figcaption>
+          </figure>
+
+          <figure class="photo-card" data-photo-card>
+            <div class="photo-frame">
+              <img src="images/IMG_4897.jpg" alt="Khoảnh khắc của Phương Vy số 2" />
+              <div class="photo-placeholder">
+                <span>02</span>
+                <strong>Thêm ảnh 2</strong>
+              </div>
+            </div>
+            <figcaption>Một nụ cười làm anh nhớ</figcaption>
+          </figure>
+
+          <figure class="photo-card" data-photo-card>
+            <div class="photo-frame">
+              <img src="images/IMG_4912.jpg" alt="Khoảnh khắc của Phương Vy số 3" />
+              <div class="photo-placeholder">
+                <span>03</span>
+                <strong>Thêm ảnh 3</strong>
+              </div>
+            </div>
+            <figcaption>Một ngày bình yên có em</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="poem-panel" aria-labelledby="poem-title">
+        <div class="poem-inner">
+          <p class="eyebrow">Một bài thơ nhỏ</p>
+          <h2 id="poem-title">Gửi Phương Vy của những mùa yêu dấu</h2>
+          <blockquote>
+            <p>
+              Gửi Phương Vy của những mùa yêu dấu,<br />
+              Trái tim anh đang tấu khúc mong chờ.<br />
+              Đời là thực mà đôi lúc như mơ,<br />
+              Anh xin phép mượn vần thơ ngỏ ý.
+            </p>
+            <p>
+              Đừng bắt anh cứ phải hoài suy nghĩ,<br />
+              Rằng làm sao để trộm nụ cười em.<br />
+              Khi ngoài kia sương lạnh đã buông rèm,<br />
+              Cho anh nép vào vai mềm, Vy nhé?
+            </p>
+            <p>
+              Một vòng tay xiết vào lòng thật nhẹ,<br />
+              Để bao nhiêu muộn phiền bỗng bay xa.<br />
+              Chỉ có em và hạnh phúc đôi ta,<br />
+              Cho anh ôm, để thấy nhà là đấy...
+            </p>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="message-panel" id="messagePanel" aria-live="polite">
+        <div class="letter-shell">
+          <div class="letter-header">
+            <p class="eyebrow">Lá thư nhỏ</p>
+            <div class="progress" aria-hidden="true">
+              <span id="progressBar"></span>
+            </div>
+          </div>
+          <p class="step-count" id="stepCount">Lời nhắn 1 / 5</p>
+          <h2 id="messageTitle">Anh có điều muốn nói...</h2>
+          <p id="messageBody">
+            Từ lúc quen em, những điều nhỏ xíu cũng tự nhiên có thêm lý do để vui.
+          </p>
+          <div class="message-actions">
+            <button class="btn btn-secondary" id="prevBtn" type="button">Trước</button>
+            <button class="btn btn-primary" id="nextBtn" type="button">Tiếp tục</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="proposal-panel" id="proposalPanel" aria-labelledby="proposal-title">
+        <div class="proposal-inner">
+          <p class="eyebrow">Câu hỏi quan trọng nhất</p>
+          <h2 id="proposal-title">
+            <span data-girl-name>Phương Vy</span>, em đồng ý làm người yêu anh nhé?
+          </h2>
+          <p>
+            Anh không hứa sẽ hoàn hảo, nhưng anh hứa sẽ luôn nghiêm túc, dịu dàng
+            và cố gắng để mỗi ngày bên em đều đáng nhớ hơn hôm qua.
+          </p>
+          <div class="proposal-actions" id="proposalActions">
+            <button class="btn btn-yes" id="yesBtn" type="button">Em đồng ý</button>
+            <button class="btn btn-no" id="noBtn" type="button">Để em nghĩ đã</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="answer-panel" id="answerPanel" aria-live="polite">
+        <div class="answer-inner">
+          <div class="diamond-ring" aria-hidden="true"></div>
+          <p class="eyebrow">Vậy là từ hôm nay...</p>
+          <h2>Mình thương nhau chính thức nha!</h2>
+          <p id="answerText">
+            Cảm ơn em vì đã bước vào thế giới của anh. Anh sẽ giữ câu trả lời này
+            thật cẩn thận.
+          </p>
+          <button class="btn btn-secondary" id="replayBtn" type="button">Xem lại</button>
+        </div>
+      </section>
+    </main>
+    <aside class="music-dock" id="musicDock" aria-hidden="true">
+      <iframe
+        id="weddingMusicPlayer"
+        src="https://www.youtube.com/embed/327_OFjUOfo?enablejsapi=1&rel=0&playsinline=1&loop=1&playlist=327_OFjUOfo"
+        title="Nhạc nền lễ đường"
+        allow="autoplay; encrypted-media"
+      ></iframe>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
